@@ -1,0 +1,86 @@
+// Side-Bar Blog
+.sidebar {
+    .filters {
+        form {
+            position: relative;
+
+            input {
+                position: relative;
+            }
+
+            button {
+                position: absolute;
+                top: 5px;
+                right: 6px;
+                padding: 8px 16px;
+                border: 0;
+                background: $accent-1;
+                color: $white;
+
+                i {
+                    font-size: 24px;
+
+                    @include media-query(1199px) {
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+
+        .filter-block {
+            .content-block {
+                display: flex;
+                gap: 16px;
+                flex-wrap: wrap;
+            }
+
+            .article-block {
+                display: flex;
+                gap: 16px;
+                align-items: center;
+                position: relative;
+
+                // overflow: hidden;
+                .article-img-box {
+                    overflow: hidden;
+                    display: flex;
+                    flex-shrink: 0;
+
+                    .article-img {
+                        -webkit-transition: all 0.6s linear 0s;
+                        transition: all 0.6s linear 0s;
+                    }
+                }
+
+                &:hover {
+                    .article-img-box {
+                        .article-img {
+                            -webkit-transform: scale(1.07);
+                            transform: scale(1.07);
+                            -webkit-transition: all 0.6s linear 0s;
+                            transition: all 0.6s linear 0s;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Blog Sidebar
+.tags {
+    display: flex;
+    padding: 0px;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 4px;
+    flex-wrap: wrap;
+
+    .medics-tag {
+        background-color: transparent;
+        padding: 8px 16px;
+    }
+
+}
+
+// - ------------------ ShopSidebar Page - 5 --------------- - //

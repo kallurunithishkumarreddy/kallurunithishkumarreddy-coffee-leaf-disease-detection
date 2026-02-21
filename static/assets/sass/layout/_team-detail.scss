@@ -1,0 +1,19 @@
+.team-detail {
+    .social-icon-bar {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            @include media-query(1099px){
+                gap: 16px;
+                padding: 0 16px 0 0;
+            }
+            li{
+                &:first-child{
+                    background: $light-black;
+                    padding: 16px 32px;
+                }
+            }
+        }
+    }
+}

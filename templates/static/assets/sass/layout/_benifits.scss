@@ -1,0 +1,259 @@
+// benifits block
+.benefits{
+    background: url('../media/banner/benefit-bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 128px 0 60px;
+    &.ser-det{
+        padding: 120px 0;
+    }
+    .benefit-line{
+        height: 2px;
+        width: 100%;
+        background-color: $accent-3;
+    }
+    .benefit-row{
+        background: transparent;
+        .benefit-block{
+            border-radius: 30px;
+            background: transparent;
+            box-shadow: $shadow;
+            margin-top: 72px;
+            position: relative;
+            &::before{
+                content: '';
+                position: absolute;
+                top: -41%;
+                left: 50%;
+                width: 24px;
+                height: 24px;
+                border-radius: 24px;
+                border: 1px solid $accent-3;                
+                background-color: $white;
+                @include media-query(1099px){
+                    left: 49%;
+                }
+                @include media-query(992px){
+                    left: 50.6%;
+                    top: -51%;
+                }
+                @include media-query(768px){
+                    left: 49%;
+                    top: -46%;
+                }
+                @include media-query(576px){
+                    top: -63%;
+                }
+                @include media-query(512px){
+                    top: -55%;
+                }
+                @include media-query(392px){
+                    top: -50%;
+                }
+            }
+            &::after{
+                content: '';
+                position: absolute;
+                top: -30%;
+                left: 54%;
+                width: 1px;
+                height: 60px;
+                border-radius: 24px;
+                background-color: $accent-3;
+                @include media-query(992px){
+                    top: -37%;
+                }
+                @include media-query(768px){
+                    top: -33%;
+                }
+                @include media-query(576px){
+                    top: -45%;
+                    left: 51.8%;
+                }
+                @include media-query(512px){
+                    top: -40%;
+                    left: 52%;
+                }
+                @include media-query(392px){
+                    top: -36%;
+                    left: 53%;
+                }
+            }
+            .img-box{
+                img{
+                    background-color: $accent-3;
+                    padding: 12px;
+                    border-radius: 5000px;
+                }
+            }
+            p{
+                @include media-query(1399px){
+                    overflow: hidden;
+                    display: -webkit-box;
+                    -webkit-line-clamp: 4; 
+                    line-clamp: 4; 
+                    -webkit-box-orient: vertical;
+                }
+            }
+        }
+    }
+}
+// -------- Benefits on Home 2 Page -------- //
+.benefit-pg-2{
+    background: url('../media/banner/benefit-bg-2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    &.v-2{
+        padding: 60px 0 0;
+    }
+    .vr-line{
+        position: relative;
+        &::before{
+            position: absolute;
+            content: '';
+            left: 50%;
+            width: 2px;
+            height: 675px;
+            background-color: $accent-3;
+            text-align: center;
+            
+        }
+        .benefit-box{
+            position: relative;
+            img{
+                background-color: $accent-3;
+                padding: 12px;
+                border-radius: 5000px;
+            }
+            &::before{
+                content: '';
+                position: absolute;
+                top: 45%;
+                right: -25.7%;
+                width: 24px;
+                height: 24px;
+                border-radius: 24px;
+                border: 1px solid $accent-3;                
+                background-color: $white;
+                @include media-query(1399px){
+                    right: -26.8%;
+                }
+                @include media-query(1199px){
+                    right: -28%;
+                }
+                @include media-query(992px){
+                    right: -31%;
+                }
+                @include media-query(768px){
+                    right: -35%;
+                    top: 54%;
+                }
+                @include media-query(576px){
+                    display: none;
+                }
+            }
+            &::after{
+                content: '';
+                position: absolute;
+                top: 52.2%;
+                right: -21.2%;
+                width: 111px;
+                height: 1px;
+                background-color: $accent-3;
+                @include media-query(1399px){
+                    top: 52.2%;
+                    right: -21.7%;
+                    width: 97px;
+                }
+                @include media-query(1199px){
+                    width: 81px;
+                }
+                @include media-query(992px){
+                    width: 61px;
+                    right: -22.7%;
+                }
+                @include media-query(768px){
+                    width: 47px;
+                    right: -23.7%;
+                    top: 60%;
+                }
+                @include media-query(576px){
+                    display: none;
+                }
+            }
+            &.v-2{
+                &::before{
+                    content: '';
+                    position: absolute;
+                    top: 45%;
+                    left: -25.2%;
+                    width: 24px;
+                    height: 24px;
+                    border-radius: 24px;
+                    border: 1px solid $accent-3;                
+                    background-color: $white;
+                    @include media-query(1399px){
+                        left: -26%;
+                    }
+                    @include media-query(1199px){
+                        left: -27%;
+                    }
+                    @include media-query(992px){
+                        left: -30%;
+                    }
+                    @include media-query(768px){
+                        left: -33.5%;
+                        top: 43%;
+                    }
+                    @include media-query(576px){
+                        display: none;
+                    }
+                }
+                &::after{
+                    content: '';
+                    position: absolute;
+                    top: 52.2%;
+                    left: -20.9%;
+                    width: 111px;
+                    height: 1px;
+                    background-color: $accent-3;
+                    @include media-query(1399px){
+                        width: 96px;
+                    }
+                    @include media-query(1199px){
+                        width: 78px;
+                    }
+                    @include media-query(992px){
+                        width: 59px;
+                        left: -21.7%;
+                    }
+                    @include media-query(768px){
+                        left: -21.7%;
+                        width: 44px;
+                        top: 48%;
+                    }
+                    @include media-query(576px){
+                        display: none;
+                    }
+                } 
+            }
+        }
+    }
+}
+
+
+// -------- Services Benefits on About Page -------- //
+// .service-benefit{
+//     .benefit-box{
+//         .benefit-title{
+//             display: flex;
+//             align-items: center;
+//             gap: 24px;
+//             border-bottom: 1px solid $gray;
+//             width: 42%;
+//             &.v-2{
+//                 width: 70%;
+//             }
+//         }
+//     }
+// }

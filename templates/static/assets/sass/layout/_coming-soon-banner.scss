@@ -1,0 +1,78 @@
+.coming-soon-page {
+    background: url('../media/backgrounds/coming-soon.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 960px;
+    @include media-query(1399px){
+        background-position: top right;
+        height: 850px;
+    }
+    @include media-query(767px){
+        background-position: center;
+    }
+    .cs-block{
+        padding-top: 87px;
+        .coming-soon-cd {
+            display: flex;
+            justify-content: center;
+    
+            ul {
+                display: flex;
+                gap: 33px;
+    
+                @include media-query(572px) {
+                    gap: 20px;
+                }
+                @include media-query(392px) {
+                    gap: 0px;
+                }
+    
+                li {
+                    background: $lightest-gray;
+                    padding: 16px 32px;
+                    border-radius: 50%;
+                    @include media-query(572px) {
+                        padding: 12px 24px;
+                    }
+    
+                    h2 {
+                        font-weight: 600;
+                        color: $light-black;
+                    }
+    
+                    h6 {
+                        font-weight: 600;
+                        color: $light-black;
+                    }
+                }
+            }
+        }
+    
+        .news-letter {
+            form {
+                input {
+                    position: relative;
+    
+                }
+    
+                button {
+                    position: absolute;
+                    top: 6px;
+                    right: 6px;
+                    padding: 8px 16px;
+                    border: 0;
+                    background: $accent-1;
+                    color: $white;
+    
+                    i {
+                        font-size: 24px;
+    
+                        @include media-query(1199px) {
+                            font-size: 16px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

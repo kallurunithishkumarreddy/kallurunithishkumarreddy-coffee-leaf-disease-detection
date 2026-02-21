@@ -1,0 +1,48 @@
+//---------- Contact Us on Home page --------------- //
+
+.contact-us {
+    .contact-btn{
+        width: 100%;
+        padding: 12px 24px;
+    }
+    .map-area {
+        .social-link {
+            ul {
+                display: flex;
+                gap: 12px;
+                li {
+                    a {
+                        background: $white;
+                        padding: 12px;
+                        border-radius: 50%;
+                    }
+                }
+            }
+        }
+        iframe{
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+    }
+}
+
+
+// ---------- Contact Banner at Home Page - 2 ---------------- //
+.contact-banner{
+    .banner-block{
+        background: url('../media/banner/contact-banner.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 30px;
+        height: 450px;
+        .text-area{
+            padding: 94px 48px;
+        }
+        &.v-2{
+            background: url('../media/banner/contact-banner-2.png');
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    }
+}

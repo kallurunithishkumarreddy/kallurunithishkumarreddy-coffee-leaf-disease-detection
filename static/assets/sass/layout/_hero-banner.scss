@@ -1,0 +1,124 @@
+// Hero Banner
+.hero-banner{
+      background: url('../media/banner/hero-banner.png');
+      background-position: center;
+      padding: 214px 0;
+      display: flex;
+      align-items: center;
+      @include media-query(1399px){
+         padding: 173px 0;
+      }
+      @include media-query(992px){
+         padding: 100px 0;
+      }
+      @include media-query(768px){
+         padding: 80px 0;
+      }
+      @include media-query(578px){
+         padding: 60px 0;
+      }
+      h1{
+            br{
+               @include media-query(578px){
+                  display: none;
+               }
+
+            }
+         }
+      &.v-2{
+         background: url('../media/banner/hero-banner-2.png');
+         // background-size: cover;
+         background-position: top left;
+         // background-attachment: fixed;
+         background-repeat: no-repeat;
+         padding: 214px 0;
+         @include media-query(1399px){
+            padding: 173px 0;
+         }
+         @include media-query(992px){
+            padding: 100px 0;
+         }
+         @include media-query(768px){
+            padding: 80px 0;
+         }
+         @include media-query(578px){
+            padding: 60px 0;
+         }
+         h1{
+            br{
+               @include media-query(578px){
+                  display: none;
+               }
+
+            }
+         }
+      }
+      &.v-3{
+         background: url('../media/banner/hero-banner-3.png');
+         // background-size: cover;
+         background-position: center;
+         // background-attachment: fixed;
+         background-repeat: no-repeat;
+         @include media-query(1399px){
+            padding: 173px 0;
+         }
+         @include media-query(992px){
+            padding: 100px 0;
+         }
+         @include media-query(768px){
+            padding: 80px 0;
+         }
+         @include media-query(578px){
+            padding: 60px 0;
+         }
+         h1{
+            br{
+               @include media-query(578px){
+                  display: none;
+               }
+
+            }
+         }
+      }
+      &.v-4{
+         background: url('../media/banner/hero-banner-4.png');
+         // background-size: cover;
+         background-position: center;
+         // background-attachment: fixed;
+         background-repeat: no-repeat;
+         display: grid;
+         align-items: center;
+         justify-content: center;
+         text-align: center;
+         @include media-query(1399px){
+            padding: 173px 0;
+         }
+         @include media-query(992px){
+            padding: 100px 0;
+         }
+         @include media-query(768px){
+            padding: 80px 0;
+         }
+         @include media-query(578px){
+            padding: 60px 0;
+         }
+         h1{
+            br{
+               @include media-query(578px){
+                  display: none;
+               }
+
+            }
+         }
+      }
+   .banner-area{
+      .text-block{
+         // position: absolute;
+         // z-index: 2;
+         // bottom: 29%;
+         // @include media-query(768px){
+         //   bottom: 45%;
+         // }
+      }
+   }
+}

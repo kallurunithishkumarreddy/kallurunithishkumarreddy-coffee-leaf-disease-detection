@@ -1,0 +1,29 @@
+// -------- coupon-code ------- //
+.checkout-page{
+    .coupon-code {
+        form {
+            position: relative;
+    
+            input {
+                position: relative;
+            }
+    
+            button {
+                position: absolute;
+                top: 5px;
+                right: 6px;
+                padding: 8px 12px;
+                border: 0;
+                background: $accent-1;
+                color: $white;
+                
+                i {
+                    font-size: 24px;
+                    @include media-query(1199px){
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+    }
+}

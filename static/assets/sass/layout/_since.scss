@@ -1,0 +1,52 @@
+.since {
+    .our-advantages {
+        .title {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .title_detail {
+            padding-left: 160px;
+        }
+    }
+    &.v-2{
+        .nav {
+            display: flex;
+            gap: 0;
+            border: 0px;
+            
+            &.nav-v_2{
+              @include media-query(1199px){
+                gap: 64px;
+              }
+              @include media-query(434px){
+                gap: 32px;
+              }
+            }
+            
+            .nav-item {
+              .nav-link {
+                color: $gray;
+                font-family: $font-primary;
+                font-size: 21px;
+                font-weight: 500;
+                line-height: 130%;
+                letter-spacing: 0.95px;
+                border: 0px;
+                padding: 8px 58px;
+        
+                &.active {
+                  color: $light-black;
+                  transition: $transition;
+                  border-bottom: 1px solid $accent-1;
+                }
+        
+                &:hover::after {
+                  width: 100%;
+                }
+              }
+            }
+          }
+    }
+}

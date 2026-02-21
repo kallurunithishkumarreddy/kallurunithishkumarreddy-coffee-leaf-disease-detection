@@ -1,0 +1,16 @@
+.background-text{
+    background-image: url('../media/backgrounds/text-image.png'); 
+    background-repeat: no-repeat; 
+    background-position: center;
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    font-family: $font-primary;
+    font-weight: 600;
+    -webkit-font-smoothing: antialiased; 
+    &.v-2{
+        background-position: right;
+    }
+    &.v-3{
+        background-position: left;
+    }
+}

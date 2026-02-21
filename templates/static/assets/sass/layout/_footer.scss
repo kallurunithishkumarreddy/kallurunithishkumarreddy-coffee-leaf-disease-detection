@@ -1,0 +1,38 @@
+
+// -------------- Newsletter --------------- //
+.newsletter{
+    background: url('../media/banner/newsletter-banner.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    form{
+        position: relative;
+        button{
+            position: absolute;
+            right: 6px;
+            top: 6px;
+        }
+    }
+}
+
+// -------------- Footer --------------- //
+footer{
+    background: url('../media/banner/benefit-bg.png');
+    background-color: $lightest-gray;
+    background-repeat: no-repeat;
+    background-size: cover;
+    .follow-us{
+        .social-link{
+            ul{
+                display: flex;
+                gap: 24px;
+                li{
+                    a{
+                        background: $white;
+                        padding: 12px;
+                        border-radius: 50%;
+                    }
+                }
+            }
+        }
+    }
+}

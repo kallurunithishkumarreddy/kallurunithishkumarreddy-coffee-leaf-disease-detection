@@ -1,0 +1,82 @@
+// Faq 
+.faq-block {
+    padding: 24px;
+    padding-right: 26px;
+    background: transparent;
+    backdrop-filter: blur(50px);
+    border: 1px solid $sec-gray;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    .accordion-button {
+        margin: 0;
+        position: relative;
+        padding: 0;
+        font-weight: 500;
+        font-size: 21px;
+        font-family: $font-sec;
+        line-height: 130%;
+        
+        @media (max-width: 992px) {
+            font-size: 20px;
+        }
+        @media (max-width: 767px) {
+            font-size: 19px;
+        }
+        @media (max-width: 575px) {
+            font-size: 18px;
+        }
+        &.collapsed {
+            border-radius: 0px;
+            padding: 0;
+            background: none;
+            margin: 0;
+            
+            &::after {
+                background-image: none !important;
+                color: $sec-gray;
+                content: "\f067";
+                font-family: $font-awesome;
+            }
+        }
+        &:not(.collapsed) {
+            color: $black;
+            background: transparent;
+            border: none;
+            box-shadow: none;
+        }
+        &:focus{
+            border: none;
+            box-shadow: none;
+        }
+        
+        &::after {
+            content: "\f068";
+            font-family: $font-awesome;
+            background-image: none !important;
+            position: absolute;
+            right: 0;
+            font-weight: 300;
+            color: $sec-gray;
+            font-size: 17px;
+            cursor: pointer;
+            
+        }
+    }
+    .accordion-collapse {
+       
+        p {
+            margin: 8px 0 0;
+        }
+    }
+}
+
+.faq{
+    form{
+        position: relative;
+        button{
+            position: absolute;
+            right: 6px;
+            top: 6px;
+        }
+    }
+}

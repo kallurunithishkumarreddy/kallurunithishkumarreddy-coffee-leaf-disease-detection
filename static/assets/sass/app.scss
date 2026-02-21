@@ -1,0 +1,158 @@
+/*---------------------------------------------"
+// Template Name: Farmer
+// Template URL: https://techpedia.co.uk/template/Farmer
+// Description:  Farmer - Organic Form Html Template
+// Version: 1.0.0
+
+===============================================   
+STYLE SHEET INDEXING
+|
+|___ Fonts
+|___ Variables
+|___ Responsive
+|___ Reset Styles
+|___ Spacing
+|___ Helper Classes
+|___ Buttons
+|___ Headings
+|___ Layout Styles
+|___ END STYLE SHEET INDEXING
+
+--------------------------------------------*/
+
+/*-------------------------
+    Fonts
+-------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Exo:wght@100;200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&display=swap');
+/*-------------------------
+    Variables
+-------------------------*/
+
+/* Fonts */
+
+$font-primary: 'Exo', sans-serif;
+$font-sec: 'Inter', sans-serif;;
+$font-awesome: "Font Awesome 5 Pro";
+
+/* Colors */
+
+$accent-1:#4F7942;
+$accent-2:#C3D64B;
+$accent-3:#8FBC8F;
+$accent-4:#CFE2CF;
+$black: #0B0C0D;
+$matte-black: #212627;
+$light-black:#282525;
+$gray:#817F7E;
+$sec-gray:#CDCCCB;
+$medium-gray:#A4A3A2;
+$lightest-gray:#F6F4F4;
+$white:#FFFBFA;
+
+/* Transitions */
+$transition: all 0.5s ease;
+
+/* Gradients */
+
+/* Shadows */
+$shadow: 1px 2px 5px 0px rgba(13, 54, 2, 0.06), 4px 9px 10px 0px rgba(13, 54, 2, 0.05), 10px 20px 13px 0px rgba(13, 54, 2, 0.03), 18px 35px 16px 0px rgba(13, 54, 2, 0.01), 27px 55px 17px 0px rgba(13, 54, 2, 0.00);
+/*-------------------------
+    Reset Styles
+-------------------------*/
+@import "basic/basic";
+
+/*-------------------------
+Helpers
+-------------------------*/
+@import "helpers/classes";
+
+@import "helpers/mixin";
+
+@import "helpers/spacing";
+
+/*-------------------------
+Elements
+-------------------------*/
+@import "elements/preloader";
+
+@import "elements/button";
+
+@import "elements/background-text";
+
+@import "elements/form";
+
+@import "elements/search-popup";
+
+@import "elements/product-modal";
+
+
+/*-------------------------
+  layouts
+-------------------------*/
+
+@import "layout/header";
+
+@import "layout/footer";
+
+@import "layout/sidebar";
+
+@import "layout/hero-banner";
+
+@import "layout/benifits";
+
+@import "layout/since";
+
+@import "layout/cards";
+
+@import "layout/about";
+
+@import "layout/common";
+
+@import "layout/service-detail";
+
+@import "layout/our-value";
+
+@import "layout/faq";
+
+@import "layout/error";
+
+@import "layout/title-banner";
+
+@import "layout/coming-soon-banner";
+
+@import "layout/contact";
+
+@import "layout/cart";
+
+@import "layout/checkout";
+
+@import "layout/blog"; 
+
+@import "layout/services";
+
+@import "layout/team";
+
+@import "layout/slider";
+
+@import "layout/signup";
+
+@import "layout/shop-list";
+
+@import "layout/team-detail";
+
+@import "layout/pagination";
+
+@import "layout/product-detail";
+
+@import "layout/pricing";
+
+@import "layout/project";
+
+@import "layout/preloader";
+
+@import "layout/testimonials";
+
+@import "layout/blog-detail";
+
+@import "layout/achievements";

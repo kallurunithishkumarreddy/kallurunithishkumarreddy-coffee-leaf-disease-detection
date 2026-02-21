@@ -1,0 +1,92 @@
+// ------------ Our Team ------------ //
+.team {
+    .team-slider {
+        margin: 0 -24px -24px;
+    }
+    .team-card-slider {
+        margin: 0 -24px -24px;
+    }
+    .team_member_block {
+        padding: 0 24px 39px 24px;
+        margin: 0 24px 24px;
+        position: relative;
+        overflow: hidden;
+
+        .team_member_img_box {
+            overflow: hidden;
+
+            img {
+                -webkit-transition: all 0.6s linear 0s;
+                transition: all 0.6s linear 0s;
+            }
+        }
+
+        .team_member_content_box {
+            position: relative;
+
+            .team_member_social_links {
+                position: absolute;
+                bottom: -100px;
+                left: 30px;
+                transition: $transition;
+                visibility: hidden;
+
+                @include media-query(1399px) {
+                    left: 18px;
+                }
+
+                @include media-query(1199px) {
+                    left: 30px;
+                }
+
+                @include media-query(992px) {
+                    left: 15px;
+                }
+
+                @include media-query(899px) {
+                    left: 45px;
+                }
+
+                @include media-query(768px) {
+                    left: 18px;
+                }
+
+                @include media-query(576px) {
+                    left: 35%;
+                }
+
+                @include media-query(450px) {
+                    left: 28%;
+                }
+
+                ul {
+                    gap: 24px;
+
+                    @include media-query(768px) {
+                        gap: 16px;
+                    }
+                }
+            }
+        }
+
+        &:hover {
+            box-shadow: $shadow;
+            border-radius: 30px;
+
+            .team_member_img_box {
+                img {
+                    -webkit-transform: scale(1.04);
+                    transform: scale(1.04);
+                    -webkit-transition: all 0.6s linear 0s;
+                    transition: all 0.6s linear 0s;
+                }
+            }
+
+            .team_member_social_links {
+                bottom: -40px;
+                visibility: visible;
+
+            }
+        }
+    }
+}

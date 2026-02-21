@@ -1,0 +1,36 @@
+
+.achievements{
+    background: url('../media/banner/achievements-bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .counter-section {
+        .counter-count {
+            padding: 48px 66px;
+            text-align: center;
+            border: 1px solid $white;
+            border-radius: 30px;
+            @include media-query(450px){
+                padding: 32px 18px;
+            }
+            @include media-query(392px){
+                padding: 24px 16px;
+            }
+        }
+    }
+    &.v-2{
+        background: url('../media/banner/achievements-bg-2.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    &.v-3{
+        background: url('../media/banner/achievements-bg-3.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    &.v-4{
+        background: url('../media/banner/achievements-bg-4.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
